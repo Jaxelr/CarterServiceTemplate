@@ -35,6 +35,7 @@ This template targets the following dotnet versions:
 | net version | template version |
 | ---- | ------ |
 | 11.0 | latest |
+| 10.0 | 0.3.0  |
 | 9.0  | 0.1.1  |
 | 8.0  | 0.0.9  |
 | 7.0  | 0.0.7  |

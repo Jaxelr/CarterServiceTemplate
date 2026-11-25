@@ -12,7 +12,7 @@
     <PackageReference Include="AspNetCore.HealthChecks.UI.Client" Version="9.0.0" />
     <PackageReference Include="Azure.Identity" Version="1.21.0" />
     <PackageReference Include="Insight.Database" Version="8.0.6" />
-    <PackageReference Include="Carter" Version="10.0.0" />
+    <PackageReference Include="Carter" Version="11.0.0" />
     <PackageReference Include="Carter.Cache" Version="0.4.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="11.0.0" />
@@ -21,10 +21,10 @@
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
     <PackageReference Include="Microsoft.Identity.Client" Version="4.92.0" />
-    <PackageReference Include="Microsoft.OpenApi" Version="3.11.0" />
-    <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.OpenApi" Version="3.11.1" />
+    <PackageReference Include="Serilog.AspNetCore" Version="11.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
-    <PackageReference Include="Scalar.AspNetCore" Version="2.19.0" />
+    <PackageReference Include="Scalar.AspNetCore" Version="3.3.0" />
   </ItemGroup>
 
   <ItemGroup>
